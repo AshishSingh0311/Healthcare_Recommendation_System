@@ -1,0 +1,6 @@
+user_id,name,email,role,password_hash
+1,Alice Smith,alice.smith@example.com,doctor,2d7ee14d0713d4306c96fc8dd18fa4bed57f7ce7c18b1e5c65a24d6e7b0ae63c
+2,Bob Johnson,bob.johnson@example.com,nurse,84b2278f8bf409fa095cbee2fd3564fbcd103ac167ba9bf20aa1522d43eadbd0
+3,Carol Lee,carol.lee@example.com,admin,713bfda78870bf9d1b261f565286f85e97ee614efe5f0faf7c34e7ca4f65baca
+4,John Patient,john.patient@example.com,patient,ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f
+5,Ashish Singh,ashishviveksingh@gmail.com,patient,8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92

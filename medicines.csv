@@ -1,0 +1,5 @@
+medicine_id,name,indications,dosage,precautions,side_effects
+2001,Paracetamol,Flu;Fever;Pain,500mg every 6 hours,Take with water,Avoid overdose
+2002,Ibuprofen,Inflammation;Pain,400mg every 8 hours,Take after food,Stomach upset
+2003,Metformin,Diabetes;Blood sugar regulation,500mg twice daily,Take with meals,Diarrhea
+2004,Aspirin,Heart Disease;Pain,75mg once daily,Do not use before surgery,Bleeding risk

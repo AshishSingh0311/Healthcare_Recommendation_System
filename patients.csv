@@ -1,0 +1,4 @@
+patient_id,name,age,gender,conditions
+1001,John Doe,42,M,hypertension
+1002,Jane Roe,35,F,diabetes
+1003,Samuel Patel,28,M,none
